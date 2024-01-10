@@ -5,7 +5,7 @@ These system properties can be set when you start your server allowing for the c
 Setting flags for the JVM can alter how it operates and the same goes for the Plazma server.   
 If you are unsure about what a flag does, it is recommended that you **do not use it.**
 
-## 어떻게 사용하나요?
+## How they work
 System properties are set when you start your server.
 You can add system properties between `java` and `-jar`.
 
@@ -22,7 +22,7 @@ Where a system property is stated as unset, setting it as true will work to enab
 Some of the Plazma system properties contain a `.` character in their name.   
 When using **Windows Powershell**, these will require wrapping in quotes. i.e. `"-DPlazma.iKnowWhatIAmDoing"`
 
-## 시스템 속성 레퍼런스
+## System Property References
 
 ### `Plazma.iKnowWhatIAmDoing`
 * 타입: `Boolean`
