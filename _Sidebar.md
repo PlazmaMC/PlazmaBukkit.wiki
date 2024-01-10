@@ -22,6 +22,7 @@
     * [[World Configuration]]
 * [[System Properties]]
   * [Paper System Properties](https://docs.papermc.io/paper/reference/system-properties)
+* [[Program Arguments]]
 * Commands
   * [Purpur Commands](https://purpurmc.org/docs/purpur/commands/)
 * [[Permissions]]
@@ -53,6 +54,7 @@
     * [[월드별 구성]]
 * [[시스템 속성]]
   * [[Paper 시스템 속성]]
+* [[프로그램 변수]]
 * 명령어
   * [[Purpur 명령어]]
 * [[퍼미션]]
