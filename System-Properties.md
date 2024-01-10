@@ -25,14 +25,14 @@ When using **Windows Powershell**, these will require wrapping in quotes. i.e. `
 ## System Property References
 
 ### `Plazma.iKnowWhatIAmDoing`
-* 타입: `Boolean`
-* 기본값: `false`
+* **Type**: `Boolean`
+* **Default**: `false`
 
 Determines whether to suppress the warnings displayed at the start of the Plazma.
 
 ### `Plazma.aggressiveOptimize`
-* 타입: `Boolean`
-* 기본값: `false`
+* **Type**: `Boolean`
+* **Default**: `false`
 
 Determine if the default applied configuration optimization can affect gameplay.   
 When enabled, the server becomes faster and safer, but it can have a big impact on gameplay.
