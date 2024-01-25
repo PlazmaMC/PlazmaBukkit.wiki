@@ -16,7 +16,6 @@
 [modr]: https://img.shields.io/badge/MODERATE-yellow?style=for-the-badge
  [bad]: https://img.shields.io/badge/BAD-orange?style=for-the-badge
 [poor]: https://img.shields.io/badge/POOR-red?style=for-the-badge
-[ndev]: https://img.shields.io/badge/IN_DEVELOPMENT-grey?style=for-the-badge
 [here]: https://github.com/PlazmaMC/PlazmaBukkit/wiki/Supported-Versions
 
 <!-- 1.20.5 -->
