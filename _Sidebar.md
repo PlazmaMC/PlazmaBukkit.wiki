@@ -1,6 +1,7 @@
 # [[English|Home]]
 
 ## About Plazma:
+* [[Supported Versions]]
 * [[Implemented Patches]]
 * [[Implemented Mods]]
 
@@ -33,6 +34,7 @@
 # [[한국어|홈]]
 
 ## 플라즈마 심층분석
+* [[지원 버전]]
 * [[추가된 패치]]
 * [[구현된 모드]]
 
