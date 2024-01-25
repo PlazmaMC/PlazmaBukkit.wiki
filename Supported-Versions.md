@@ -53,4 +53,4 @@
 | [1.20.2][2002t] | [![S][longtrm]][here] | [![T][exec]][here] | 100%     | [![Build Status][2002s]][2002w] |
 | [1.20.1][2001t] | [![S][dropped]][here] | [![T][exec]][here] | 100%     | [![Build Status][nulls]][2001w] |
 | [1.19.4][1904t] | [![S][support]][here] | [![T][exec]][here] | 100%     | [![Build Status][nulls]][1904w] |
-| [1.19.2][1902t] | [![S][working]][here] | [![T][ndev]][here] |   0%     | [![Build Status][nulls]][1902w] |
+| [1.19.2][1902t] | [![S][working]][here] | [![T][poor]][here] |   0%     | [![Build Status][nulls]][1902w] |
